@@ -1,0 +1,63 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# PyCharm
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# Secrets
+secrets.toml
+.streamlit/secrets.toml
+
+# Large ML files
+*.keras
+*.pth
+*.h5
+*.pkl
+*.joblib
+
+# Datasets
+*.zip
+dataset/
+Dataset/
+
+# Secrets
+.streamlit/secrets.toml
+secrets.toml
+*.env
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+venv/
+env/
+*.egg-info/
+
+# Streamlit
+.streamlit/
+
+# Model files (optional - large binary, consider Git LFS)
+# *.keras
+# *.h5
+
+# Data
+feedback.csv
+screenshots/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
