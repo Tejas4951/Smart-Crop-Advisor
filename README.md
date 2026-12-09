@@ -135,12 +135,7 @@ please contact the author.
 
 ## ---------------------------------------------------------------------------------
 
-## 🔗 Links
 
-Live Demo: https://www.youtube.com/watch?v=E19AvVu8KFk
-GitHub Repository: https://github.com/Adeshkachare/Smart_Crop_Advisor
-
-## ---------------------------------------------------------------------------------
 
 ## 🙌 Thank You
 Thanks to everyone who supported or reviewed this project. 
